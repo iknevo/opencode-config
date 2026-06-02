@@ -3,11 +3,7 @@
   "autoupdate": false,
   "lsp": true,
   "permission": {
-    "edit": "ask",
-    "task": "allow",
-    "read": "allow",
-    "glob": "allow",
-    "grep": "allow",
+    "*": "allow",
     "bash": {
       "*": "allow",
       "git add -A*": "deny",
@@ -17,5 +13,5 @@
       "*--force-with-lease*": "deny",
       "rm *": "ask"
     }
-  }
+  },
 }
