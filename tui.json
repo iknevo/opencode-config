@@ -3,7 +3,7 @@
   "theme": "nevo",
   "leader_timeout": 2000,
   "keybinds": {
-    "leader": "ctrl+x",
+    "leader": "ctrl+a",
     "app_exit": "<leader>q",
     "app_debug": "none",
     "app_console": "none",
